@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Mandarin Adventure</string>
+    <string name="app_subtitle_zh">汉语冒险</string>
+    <string name="nav_world">World</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_quests">Quests</string>
+    <string name="nav_bag">Profile</string>
+    <string name="action_continue">Continue Journey</string>
+    <string name="action_new_game">New Adventure</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_save">Save Progress</string>
+    <string name="action_talk">Talk</string>
+    <string name="action_inspect">Inspect</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_slow">Slow</string>
+    <string name="action_speak">Speak</string>
+    <string name="tts_unavailable">Chinese voice pack unavailable on this device. You can still read Pinyin and tone guides.</string>
+    <string name="speech_unavailable">Speech recognition is unavailable on this device. Practice aloud and use audio replay instead.</string>
+    <string name="mic_permission_needed">Microphone access is needed for speaking challenges. You can still listen and self-practice.</string>
+</resources>

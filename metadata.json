@@ -1,0 +1,6 @@
+{
+  "name": "Mandarin Adventure",
+  "description": "An immersive anime-inspired RPG adventure that teaches Simplified Mandarin Chinese through exploration, NPC conversations, quests, audio pronunciation, and adaptive spaced repetition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
