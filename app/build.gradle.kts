@@ -26,7 +26,7 @@ android {
       val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/release_key.jks"
       storeFile = file(keystorePath)
       storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "cout<<"key";"
+      keyAlias = "cout<<\"key\";"
       keyPassword = System.getenv("KEY_PASSWORD")
     }
     create("debugConfig") {
